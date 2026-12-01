@@ -6,11 +6,12 @@ My primary expertise is in frontend development with React and TypeScript, but m
 
 ## What I work with
 
-- **Frontend:** React, Next.js, TypeScript, Redux Toolkit
-- **Backend:** Node.js, NestJS, PostgreSQL
-- **Testing:** Jest, React Testing Library, Cypress
-- **Developer Experience:** UI component libraries, monorepos, build tooling, CI/CD
-- **Infrastructure:** Docker, GitHub Actions, GitLab CI
+- **Core**: React, Next.js, TypeScript, JavaScript, HTML, CSS
+- **Frontend**: Redux Toolkit, RTK Query, ApolloClient, React Hook Form, Yup, Tailwind CSS, Styled Components (CSS-in-JS), CSS modules, Material UI, PrimeReact, Storybook
+- **Backend**: NestJS, TypeORM, JWT authentication, PostgreSQL, REST API 
+- **API & Data**: REST APIs, GraphQL, authentication flows, caching, pagination, data-heavy interfaces
+- **Testing**: Unit testing, integration testing, end-to-end testing with Jest, Vitest, Cypress, Playwright
+- **Tooling & DevOps**: GitHub Actions, Vite, Webpack, Nx, Lerna, Docker, CI/CD workflows
 
 ## What I'm interested in
 
