@@ -6,8 +6,8 @@ My primary expertise is in frontend development with React and TypeScript, but m
 
 ## What I work with
 
-- **Core**: React, Next.js, TypeScript, JavaScript, HTML, CSS
-- **Frontend**: Redux Toolkit, RTK Query, ApolloClient, React Hook Form, Yup, Tailwind CSS, Styled Components (CSS-in-JS), CSS modules, Material UI, PrimeReact, Storybook
+- **Core**: TypeScript, JavaScript, HTML, CSS
+- **Frontend**: React, Next.js, Redux Toolkit, RTK Query, ApolloClient, React Hook Form, Yup, Tailwind CSS, Styled Components (CSS-in-JS), CSS modules, Material UI, PrimeReact, Storybook
 - **Backend**: NestJS, TypeORM, JWT authentication, PostgreSQL, REST API 
 - **API & Data**: REST APIs, GraphQL, authentication flows, caching, pagination, data-heavy interfaces
 - **Testing**: Unit testing, integration testing, end-to-end testing with Jest, Vitest, Cypress, Playwright
