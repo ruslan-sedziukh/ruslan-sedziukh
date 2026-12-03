@@ -28,6 +28,6 @@ I believe that good software should be simple, maintainable, predictable, and ea
 
 I value engineering cultures that encourage ownership, critical thinking, open technical discussions, and continuous learning.
 
-I balance designing and implementing solutions myself with AI-assisted development to maintain a deep understanding of the code, retain full ownership of technical decisions, and improve productivity.
+I prefer to design and implement solutions myself to ensure a deeper understanding of the code and take full ownership of it. I use AI to reduce time spent on repetitive changes, investigate codebases, validate assumptions, review my code, and build prototypes when needed.
 
 Programming is not just my profession - it's something I genuinely enjoy.
