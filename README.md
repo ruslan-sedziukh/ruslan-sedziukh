@@ -1,6 +1,6 @@
 # Hi there!
 
-I'm a Software Engineer with nearly 5 years of experience and a Bachelor's degree in Applied Physics.
+I'm a Software Engineer with a Bachelor's degree in Applied Physics.
 
 My primary expertise is in frontend development with React and TypeScript, but my interests extend beyond the frontend. I also work with Node.js and NestJS and continuously broaden my understanding of software architecture and backend development.
 
